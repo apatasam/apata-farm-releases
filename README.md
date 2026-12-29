@@ -33,4 +33,6 @@ A licence is for one buyer and works on the number of computers in its plan. Sha
 
 The app checks for new versions by itself and shows a banner: press **Update now**. Your accounts, proxies and settings stay.
 
-Help: WhatsApp [+234 703 011 9968](https://wa.me/2347030119968) · News and updates: [Telegram channel](https://t.me/+3a2HNJI6PS1jYzA0)
+Help: WhatsApp [+234 703 011 9968](https://wa.me/2347030119968)
+
+Contact us, request a customisation or send feedback: [toluwanisam001@gmail.com](mailto:toluwanisam001@gmail.com)
