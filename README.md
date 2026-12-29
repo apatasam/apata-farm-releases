@@ -16,7 +16,10 @@ Not sure which Mac you have? Apple menu → About This Mac → "Chip" (Apple M�
 
 ## Install
 
-**Mac:** unzip, drag **Apata Farm.app** into Applications. The first time, right-click it → **Open** → **Open** (the app is not from the App Store).
+**Mac:** unzip, drag **Apata Farm.app** into Applications and open it. The app is not from the App Store, so the first time macOS refuses it:
+- macOS 15 (Sequoia) and newer: click **Done**, then open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to "Apata Farm", then **Open Anyway** again.
+- Older macOS: right-click the app → **Open** → **Open**.
+- If macOS says the app "is damaged", open Terminal and run `xattr -dr com.apple.quarantine /Applications/Apata\ Farm.app`, then open it again.
 
 **Windows:** unzip, open the folder, double-click **Apata Farm.exe**. If Windows says "Windows protected your PC", click **More info** → **Run anyway**. Google Chrome must be installed.
 
